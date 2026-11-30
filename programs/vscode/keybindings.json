@@ -319,5 +319,14 @@
   {
     "key": "alt+z",
     "command": "workbench.action.navigateBackInNavigationLocations"
+  },
+  {
+    "key": "ctrl+shift+g",
+    "command": "workbench.view.scm"
+  },
+  {
+    "key": "ctrl+shift+g",
+    "command": "-workbench.view.scm",
+    "when": "workbench.scm.active"
   }
 ]
