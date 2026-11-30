@@ -11,6 +11,8 @@
     "workbench.productIconTheme": "old-codicon",
     "workbench.editor.useModal": "off", // don't open settings in a weird half-editor modal
     "workbench.layoutControl.enabled": false,
+    "workbench.browser.showInTitleBar": false,
+    "workbench.tree.expandMode": "doubleClick",
     "files.insertFinalNewline": true,
     "editor.fontFamily": "'Iosevka Extended', 'Droid Sans Mono', 'monospace', monospace",
     "editor.fontLigatures": false,
@@ -42,6 +44,24 @@
     "gitlens.ai.enabled": false,
     "git.blame.editorDecorationForeground": "#f8f8ff3f",
     "git.blame.statusBarItem.enabled": false,
+    "gitlens.views.scm.grouped.views": {
+        "commits": true,
+        "branches": true,
+        "remotes": true,
+        "stashes": true,
+        "tags": true,
+        "worktrees": true,
+        "contributors": true,
+        "fileHistory": false,
+        "repositories": true,
+        "searchAndCompare": false,
+        "launchpad": true
+    },
+    "gitlens.advanced.messages": {
+        "suppressGitDisabledWarning": true,
+        "suppressGitMissingWarning": true
+    },
+
     // semantic highlighting
     "editor.semanticTokenColorCustomizations": {
         "[One Dark Pro Darker]": {
@@ -191,6 +211,7 @@
     // cf: https://github.com/dotnet/roslyn/blob/b7e891b8a884be1519a709edc7121140c5a1fac2/src/Features/Core/Portable/InlineHints/AbstractInlineParameterNameHintsService.cs#L227
     "dotnet.inlayHints.suppressInlayHintsForParametersThatMatchMethodIntent": true,
     "dotnet.server.suppressMiscellaneousFilesToasts": true,
+    "dotnet.preferVisualStudioCodeFileSystemWatcher": true,
     "dotnet.typeMembers.memberInsertionLocation": "withOtherMembersOfTheSameKind",
     "dotnet.typeMembers.propertyGenerationBehavior": "preferAutoProperties",
     "dotnetAcquisitionExtension.enableLanguageModelTools": false,
@@ -520,6 +541,7 @@
     "inlineChat.lineNaturalLanguageHint": false,
     "chat.useFileStorage": false,
     "chat.sendElementsToChat.enabled": false,
+    "chat.titleBar.signIn.enabled": false,
     "workbench.browser.sendElementsToChat.attachImages": false,
     "chat.sendElementsToChat.attachCSS": false,
     "chat.promptFiles": false,
@@ -529,19 +551,5 @@
         "windsurf": false,
         "cursor-global": false,
         "cursor-workspace": false
-    },
-
-    "gitlens.views.scm.grouped.views": {
-        "commits": true,
-        "branches": true,
-        "remotes": true,
-        "stashes": true,
-        "tags": true,
-        "worktrees": true,
-        "contributors": true,
-        "fileHistory": false,
-        "repositories": true,
-        "searchAndCompare": false,
-        "launchpad": true
     },
 }
