@@ -16,7 +16,6 @@ let
     # csharp lsp and debugger
     ms-dotnettools.csharp
     ms-dotnettools.csdevkit
-    ms-dotnettools.vscode-dotnet-runtime
     # python syntax highlighting + language server
     ms-python.python
     ms-python.vscode-pylance
