@@ -1,0 +1,29 @@
+# This code is free software; you can redistribute it and/or modify it under
+# the terms of the new BSD License.
+#
+# Copyright (c) 2010, Sebastian Staudt
+# Copyright (c) 2026, Zoë Courvoisier
+
+# A nano configuration file to enable syntax highlighting of some Jujutsu specific
+# files with the GNU nano text editor (http://www.nano-editor.org)
+#
+
+syntax "jj-desc" "(.*\.jjdescription)"
+
+# Commit message
+color red ".*"
+color yellow "^.{0,72}"
+
+# Comments
+color brightblack "^(JJ:).*"
+
+# Files changes
+color white       "JJ: [[:space:]]+(A|M|D|C|R)[[:space:]].*"
+color red         "JJ: [[:space:]]+D"
+color green       "JJ: [[:space:]]+M"
+color cyan        "JJ: [[:space:]]+A"
+color yellow      "JJ: [[:space:]]+C"
+color blue        "JJ: [[:space:]]+R"
+
+# Trailing spaces (+LINT is not ok, git uses tabs)
+color ,green "[[:space:]]+$"

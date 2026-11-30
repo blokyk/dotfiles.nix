@@ -11,11 +11,12 @@ let
   };
 in
 nanorc.overrideAttrs (prev: {
-  src = <nano-syntax-highlighting>;
+  src = builtins.storePath <nano-syntax-highlighting>;
 
   postUnpack = (prev.postUnpack or "") + ''
     cp "${nix-nanorc}" "$sourceRoot/nix.nanorc"
-    cp "${typst-nanorc}" "$sourceRoot/typst.nanorc";
+    cp "${typst-nanorc}" "$sourceRoot/typst.nanorc"
+    cp "${./jj.nanorc}" "$sourceRoot/jj.nanorc"
   '';
 
   patches = [ ./git-commit-highlight-long-message.patch ];

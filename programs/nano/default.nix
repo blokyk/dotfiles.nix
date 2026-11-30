@@ -1,12 +1,18 @@
 { lib, pkgs, ... }:
 let
-  nanorc-pkg = pkgs.callPackage ./nanorc-pkg.nix { };
   rc-format = import ./format.nix { inherit lib; };
 in {
+  nixpkgs.overlays = [(
+    final: prev: {
+      # for some reason, we get infrec if we don't explicitly pass nanorc
+      nanorc = prev.callPackage ./nanorc-pkg.nix { inherit (prev) nanorc; };
+    }
+  )];
+
   home.packages = [ pkgs.nano ];
   home.sessionVariables.EDITOR = lib.getExe pkgs.nano;
   home.file.".nanorc".text = ''
-    include "${nanorc-pkg}/share/*.nanorc"
+    include "${pkgs.nanorc}/share/*.nanorc"
 
     ## If <Tab> should always produce four spaces when editing a Python file,
     ## independent of the settings of 'tabsize' and 'tabstospaces':
