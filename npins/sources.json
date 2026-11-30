@@ -222,9 +222,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "d7dba42291d2776547af0175a2e07dccbe86d961",
-      "url": "https://github.com/blokyk/packages.nix/archive/d7dba42291d2776547af0175a2e07dccbe86d961.tar.gz",
-      "hash": "sha256-snv2KVSXUJjRz9snnux3HnXrw+D5LYrcHVZAl94qSpw="
+      "revision": "9c8e917a059e5064c80796506ac8ded488fa7e78",
+      "url": "https://github.com/blokyk/packages.nix/archive/9c8e917a059e5064c80796506ac8ded488fa7e78.tar.gz",
+      "hash": "sha256-2PdYcApE1Al4H/BI162zx5fkbE+h+ex4USt7r1kFETE="
     }
   },
   "version": 8

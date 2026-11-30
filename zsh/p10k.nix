@@ -26,7 +26,9 @@
           enabledAtoms = [
             "pre"
             "change"
+            " "
             "|"
+            " "
             "desc"
             "post"
           ];
@@ -35,7 +37,7 @@
             pre.content = ''res+="%B%F{blue}jj:("'';
             post.content = ''res+="%B%F{blue})"'';
 
-            "|".content = ''res+=" %F{244}|%f "'';
+            "|".content = ''res+="%F{244}|%f"'';
 
             change.showCommitID = false;
             desc.maxLength = 25;
