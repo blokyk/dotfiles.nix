@@ -12,8 +12,15 @@
 
       ui.diff-formatter = ":git";
 
-      # never push commits that start with `private:` or `wip:`
-      git.private-commits = "description('private:*') | description('wip:*')";
+      revset-aliases = {
+        # never push commits that start with `private:` or `wip:`,
+        # or that don't have a description at all
+        "private()" = ''
+          description("private:*") | description("wip:*") | description("")
+        '';
+      };
+
+      git.private-commits = "private()";
     };
   };
 }
