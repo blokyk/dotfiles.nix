@@ -35,6 +35,7 @@ let
     editorconfig.editorconfig
     # finds 'todo:' and 'fixme:' comments and displays them by-file
     gruntfuggly.todo-tree
+    jjk.jjk
     # remote ssh stuff
     ms-vscode.remote-explorer
     ms-vscode-remote.remote-ssh
