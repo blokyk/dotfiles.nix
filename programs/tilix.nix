@@ -19,7 +19,7 @@
   home.packages = [ pkgs.tilix ];
 
   # set tilix as the default terminal in gnome
-  # 1) "modern" but only works if XDG_DATA_DIRS contains ~/.nix-profile/share
+  # 1) "modern" but not supported by everything
   xdg.configFile."xdg-terminals.list".text = ''
     com.gexperts.Tilix.desktop
     org.gnome.Terminal.desktop

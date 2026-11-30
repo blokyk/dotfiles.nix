@@ -13,6 +13,29 @@ in {
     };
   };
 
+  xdg.mime.enable = true;
+
+  xdg.mimeApps = {
+    enable = true;
+
+    defaultApplications = {
+      "application/zip" = "org.gnome.FileRoller.desktop";
+      "application/vnd.rar" = "org.gnome.FileRoller.desktop";
+      "application/x-compressed-tar" = "org.gnome.FileRoller.desktop";
+
+      "text/markdown" = "org.gnome.TextEditor.desktop";
+
+      # open binary files in imhex by default
+      "application/octet-stream" = "imhex.desktop";
+
+      "video/*" = "vlc.desktop";
+    };
+
+    # everything in defaultApplications *needs* to have an explicit association,
+    # so just add it by default in case it's not set already
+    associations.added = config.xdg.mimeApps.defaultApplications;
+  };
+
   xdg.desktopEntries = {
     xcolor = {
       name = "XColor";

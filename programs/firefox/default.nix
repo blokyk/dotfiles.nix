@@ -1,4 +1,4 @@
-{ config, pkgs, ... }: {
+{ config, lib, pkgs, ... }: {
   imports = [
     ./search.nix
     ./extensions.nix
@@ -23,4 +23,19 @@
       "dom.w3c_touch_events.enabled" = 1;
     };
   };
+
+  xdg.mimeApps.defaultApplications =
+    let
+      firefoxDotDesktop = lib.getName config.programs.firefox.package.desktopItem;
+
+      mimeTypes = [
+        "x-scheme-handler/http" "x-scheme-handler/https" "text/html"
+        "x-scheme-handler/chrome"
+        "application/x-extension-htm" "application/x-extension-html"
+        "application/x-extension-shtml"
+        "application/xhtml+xml"
+        "application/x-extension-xhtml" "application/x-extension-xht"
+      ];
+    in
+      lib.genAttrs mimeTypes (_: firefoxDotDesktop);
 }
