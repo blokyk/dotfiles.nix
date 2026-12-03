@@ -4,7 +4,6 @@ let
   toTOML = (pkgs.formats.toml { }).generate;
 in {
   services.ringboard = {
-    client.package = pkgs.callPackage ./package.nix { };
     x11.enable = true;
   };
 
@@ -12,7 +11,7 @@ in {
     "ringboard/x11.toml".source = toTOML "ringboard-x11-config.toml" {
       version = "1";
       auto_paste = false;
-      fast_path_optimizations = false; # allows ringboard to not keep passwords
+      #fast_path_optimizations = false; # allows ringboard to not keep passwords
     };
   };
 }
