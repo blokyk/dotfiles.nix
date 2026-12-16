@@ -40,7 +40,10 @@
             "|".content = ''res+="%F{244}|%f"'';
 
             change.showCommitID = false;
-            desc.maxLength = 25;
+            desc = {
+              emptyIcon = "✏️ "; # this is actually emoji+nbsp, because on tilix the emoji isn't large enough
+              maxLength = 25;
+            };
           };
         };
       }
