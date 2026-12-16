@@ -9,9 +9,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "b4471ec56911541f72f7a7b9b8fee7f42183f21b",
-      "url": "https://github.com/Mic92/fast-nix-gc/archive/b4471ec56911541f72f7a7b9b8fee7f42183f21b.tar.gz",
-      "hash": "sha256-CNSHu5tKx//E9+ayDlfhk9C/3JVDFxiB0PKYQA37CC4="
+      "revision": "aa50b1e254d7f1fbd196f1b6723bbb684560992e",
+      "url": "https://github.com/Mic92/fast-nix-gc/archive/aa50b1e254d7f1fbd196f1b6723bbb684560992e.tar.gz",
+      "hash": "sha256-KP6IcjC9E5OBQj8jpAunmFTrcBB/kHcN+8IjoV7Dn2E="
     },
     "figlet-fonts": {
       "type": "Git",
@@ -35,9 +35,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "095fef2f265c3c0da4fe315efba8f8a04495ab34",
-      "url": "https://github.com/nix-community/home-manager/archive/095fef2f265c3c0da4fe315efba8f8a04495ab34.tar.gz",
-      "hash": "sha256-X6xa6sGA7RnJQuZGbFMC+K+KToWAlBDCCjJXfTwEPsw="
+      "revision": "e07373d2912055ee814b53067971ab098ac153d6",
+      "url": "https://github.com/nix-community/home-manager/archive/e07373d2912055ee814b53067971ab098ac153d6.tar.gz",
+      "hash": "sha256-Pxvay1c8AFqkWxksNkV3MF1vt8HlNSbP+hqBeVnub4U="
     },
     "hotline-suwayomi": {
       "type": "Git",
@@ -61,9 +61,9 @@
       },
       "branch": "dist",
       "submodules": false,
-      "revision": "58e132d0b34e5b082dcbbbe0f880e38abff567b7",
-      "url": "https://github.com/IndieWikiBuddy/indie-wiki-buddy-data/archive/58e132d0b34e5b082dcbbbe0f880e38abff567b7.tar.gz",
-      "hash": "sha256-KwFOZ/FTDS/CiuE5mudvCHBhr3RqNjFb9Bu6Q2lfOMw="
+      "revision": "9e5647cb97e3851f5a8f09cbb1a474fcd97013b6",
+      "url": "https://github.com/IndieWikiBuddy/indie-wiki-buddy-data/archive/9e5647cb97e3851f5a8f09cbb1a474fcd97013b6.tar.gz",
+      "hash": "sha256-ACtJ523hHxJMzbsOVGBzZtTWqkHUWMVuPnv5e7/Aw08="
     },
     "lix": {
       "type": "Git",
@@ -75,9 +75,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "e236f40699ca7b5be48740da80dc4881e177f4f0",
-      "url": "https://git.lix.systems/lix-project/lix/archive/e236f40699ca7b5be48740da80dc4881e177f4f0.tar.gz",
-      "hash": "sha256-OQx+1Lmgb0svLV6GhTjLzdQTc3/30bMKmrPC5VTubDc="
+      "revision": "cd4100254381feb1df294d2aa3c08cdc49e34094",
+      "url": "https://git.lix.systems/lix-project/lix/archive/cd4100254381feb1df294d2aa3c08cdc49e34094.tar.gz",
+      "hash": "sha256-Furb1RulLpOz/8B5MnxqwSQwIxYCs7Nm24LBxZMN0+0="
     },
     "nano-syntax-highlighting": {
       "type": "Git",
@@ -88,9 +88,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "ce0e7100dc9af181c258c5eb244b9d39e84e9936",
-      "url": "https://github.com/galenguyer/nano-syntax-highlighting/archive/ce0e7100dc9af181c258c5eb244b9d39e84e9936.tar.gz",
-      "hash": "sha256-fJ4fleEXTz0MtVB9iqBbjFylhxh/K/pQ/YEPkAlx7GA="
+      "revision": "53dbe706b2d9c9d826c2e4f7c8766a1a3d90a4ec",
+      "url": "https://github.com/galenguyer/nano-syntax-highlighting/archive/53dbe706b2d9c9d826c2e4f7c8766a1a3d90a4ec.tar.gz",
+      "hash": "sha256-y1F/o5YZ1GivHFLcboi5ANq4owtX29uchzcJ1WLf30c="
     },
     "nanonix": {
       "type": "Git",
@@ -114,9 +114,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "aec4f8fc84ef785b788bf5c9db941d3d92da5540",
-      "url": "https://github.com/blokyk/nix-debug/archive/aec4f8fc84ef785b788bf5c9db941d3d92da5540.tar.gz",
-      "hash": "sha256-tU9c6h/Q1AtICSZDLyr3aWl119fWPZOGE1yePXHW77I="
+      "revision": "98ab634e7e8820c3402d6ad5d6cb9367489b5468",
+      "url": "https://github.com/blokyk/nix-debug/archive/98ab634e7e8820c3402d6ad5d6cb9367489b5468.tar.gz",
+      "hash": "sha256-b71JzUccp6hP04ofOqjy+haRv9o7qSOPHHYFvzrpXD0="
     },
     "nix-diff-rs": {
       "type": "Git",
@@ -127,16 +127,16 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "a8c9a1b679bf412f5a9d3707cdb41dba20938c23",
-      "url": "https://github.com/Mic92/nix-diff-rs/archive/a8c9a1b679bf412f5a9d3707cdb41dba20938c23.tar.gz",
-      "hash": "sha256-+cc2D67WrpBHagcqLqVEbkFk8mvZaIAW3NUM1JWqeqE="
+      "revision": "68e4eabcad40603eddfa5aa445ae573a3cd74bdf",
+      "url": "https://github.com/Mic92/nix-diff-rs/archive/68e4eabcad40603eddfa5aa445ae573a3cd74bdf.tar.gz",
+      "hash": "sha256-FScOyRJBZ6me6Z71WM14/dgBJv6ZcGERgvDcgepRtpw="
     },
     "nixpkgs": {
       "type": "Channel",
       "name": "nixpkgs-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.11pre1106677.5c9de89ec55b/nixexprs.tar.xz",
-      "hash": "sha256-TmjnoezEMTuSmEjtCa9gTaK6hLOFJv+ZvIDCu5s9vec="
+      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1140914.5845f98838c9/nixexprs.tar.xz",
+      "hash": "sha256-xAEEzGwcA8fmOi+Ru9FYV3NxOk5dY4TaR9F99weRPB4="
     },
     "nixpkgs-gnome-48": {
       "type": "Channel",
@@ -156,9 +156,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "ffbf605a17d53c076afa394c3d9ed3d112e02e18",
-      "url": "https://code.maralorn.de/maralorn/nix-output-monitor/archive/ffbf605a17d53c076afa394c3d9ed3d112e02e18.tar.gz",
-      "hash": "sha256-l9JFud0pJ/JpYaTeNDbaaLfns8tBIOGCknBWwcUUg6Y="
+      "revision": "86ac06d89143233244920c36cacbe465cf9c2891",
+      "url": "https://code.maralorn.de/maralorn/nix-output-monitor/archive/86ac06d89143233244920c36cacbe465cf9c2891.tar.gz",
+      "hash": "sha256-lLJbJbJ9wXtrNKDvC6vJX+69147gjjdbZkZz3+yiRuI="
     },
     "open-on-git-remote": {
       "type": "Git",
@@ -182,9 +182,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "a4dff67df49f47f4f1e59afb6a335dea1c1daf7a",
-      "url": "https://gitlab.com/api/v4/projects/rycee%2Fnur-expressions/repository/archive.tar.gz?sha=a4dff67df49f47f4f1e59afb6a335dea1c1daf7a",
-      "hash": "sha256-DtI8GRZe9cU9ZYdDPwHGWFN+aMsloMi8PodEjy5r1rA="
+      "revision": "401863d86c5836e75708b9891f0c1f1750b4a82b",
+      "url": "https://gitlab.com/api/v4/projects/rycee%2Fnur-expressions/repository/archive.tar.gz?sha=401863d86c5836e75708b9891f0c1f1750b4a82b",
+      "hash": "sha256-R6C1J1yqSmqZvfG36IOdykB+VIuWhH+7Hs8p/mPvNhw="
     },
     "thesauruses": {
       "type": "Git",
@@ -195,9 +195,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "f26fe63f63f0d74168fbf8de8dbee2eac070e925",
-      "url": "https://github.com/hunspell/mythes/archive/f26fe63f63f0d74168fbf8de8dbee2eac070e925.tar.gz",
-      "hash": "sha256-xMy0a47uGaQm6RdFDaaYzHkV4seSLHQM5pHBoI6T8bc="
+      "revision": "dd077939ef2cf3a1a866e3d40ae7c6d5cc78abbb",
+      "url": "https://github.com/hunspell/mythes/archive/dd077939ef2cf3a1a866e3d40ae7c6d5cc78abbb.tar.gz",
+      "hash": "sha256-QMb/f1d0AoH3fxCbd04X/Hb/8ZUuIaK38xjJsYTrR5M="
     },
     "wrapper-manager": {
       "type": "Git",
@@ -222,9 +222,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "9c8e917a059e5064c80796506ac8ded488fa7e78",
-      "url": "https://github.com/blokyk/packages.nix/archive/9c8e917a059e5064c80796506ac8ded488fa7e78.tar.gz",
-      "hash": "sha256-2PdYcApE1Al4H/BI162zx5fkbE+h+ex4USt7r1kFETE="
+      "revision": "84dce63e985f4fcc72d780bf4996ea36d1d5865f",
+      "url": "https://github.com/blokyk/packages.nix/archive/84dce63e985f4fcc72d780bf4996ea36d1d5865f.tar.gz",
+      "hash": "sha256-sjFr4saUigVgDiUduV7jYmrhiP+BU0zl0MrQnW8lzUU="
     }
   },
   "version": 8

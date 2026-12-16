@@ -4,7 +4,7 @@
 
   # select username based on host
   home.username = {
-    LOQ-15AHP9 = "blokyk";
+    loqqie = "blokyk";
     dragonnier = "courvoie";
     aa = "courvoie";
   }.${hostname};
