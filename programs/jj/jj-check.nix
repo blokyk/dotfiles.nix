@@ -6,6 +6,28 @@ let
   };
 
   check-wrapper = pkgs.writeShellScript "jj-check-wrapper" ''
+    containsElement () {
+      local e match="$1"
+      shift
+      for e; do [[ "$e" == "$match" ]] && return 0 || continue; done
+      return 1
+    }
+
+    if containsElement "-h" "$@" || containsElement "--help" "$@"; then
+      echo 'Run pre-commit hooks on a given revset'
+      echo
+      echo 'Usage:'
+      echo "  jj check [-r REVSET] [...arguments for 'jj run']"
+      echo
+      echo "If no revset is specified, 'jj check' will run on all mutable (non-private) descendents"
+      exit 0
+    fi
+
+    # if the user didn't specify a revision range, include all mutable, non private commits
+    if ! containsElement "-r" "$@"; then
+      set -- '-r' 'reachable(@, mutable()) ~ private()' "$@"
+    fi
+
     # capture the state *before* the checks runs
     pre_fix_op="$(jj op log -G -n 1 -T id)"
 
@@ -20,12 +42,12 @@ let
     # if files were modified by this check, the op ids will be different
     if [[ "$pre_fix_op" != "$post_fix_op" ]]; then
       # restore the repo to before the fix
-      jj op restore "$pre_fix_op"
+      jj op restore "$pre_fix_op" 1>/dev/null 2>/dev/null
 
       # then tell the user how to apply the modified version
       echo
       echo -e '\e[1;33mWarn:\e[39m Files were modified by this check. Repo state has been reverted to previous state.\e[0m'
-      echo -e '\e[1;34mInfo:\e[0m Use `jj op show '"''${post_fix_op:0:12}"'` to preview them.'
+      echo -e '\e[1;34mInfo:\e[0m Use `jj op show -p '"''${post_fix_op:0:12}"'` to preview them.'
       echo -e              '      and \e[1m`jj op restore '"''${post_fix_op:0:12}"'`\e[0m to accept them.'
     else
       echo
@@ -45,7 +67,11 @@ let
       set -euo pipefail
 
       # show the change currently being checked
-      jj --color=always log -r "$JJ_CHANGE_ID" --no-graph -T '"checking " ++ change_id.shortest(8) ++ label("description placeholder", " (" ++ description.first_line() ++ ")") ++ "\n"'
+      jj --color=always log -r "$JJ_CHANGE_ID" --no-graph -T '
+        "checking " ++ change_id.shortest(8)
+        ++ label("description placeholder", " (" ++ description.first_line() ++ ")")
+        ++ "\n"
+      '
 
       # in the list of files that `jj diff` will give us, each path will be the one
       # in the "real" working tree, instead of this temporary copy.
