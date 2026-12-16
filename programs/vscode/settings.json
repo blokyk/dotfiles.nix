@@ -61,6 +61,7 @@
         "suppressGitDisabledWarning": true,
         "suppressGitMissingWarning": true
     },
+    "jjk.enableAnnotations": false,
 
     // semantic highlighting
     "editor.semanticTokenColorCustomizations": {
