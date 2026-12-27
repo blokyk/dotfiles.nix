@@ -1,5 +1,8 @@
 { ... }: {
-  imports = [ ./jj-check.nix ];
+  imports = [
+    ./graph-colors.nix
+    ./jj-check.nix
+  ];
 
   programs.jujutsu = {
     enable = true;
