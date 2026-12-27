@@ -12,7 +12,7 @@
         # remap the "windows recall" key:
         #   - if pressed quickly, to right-click/context menu
         #   - if held, to leftctrl
-        leftmeta+leftshift+f23 = overloadt(control, compose, 250)
+        leftmeta+leftshift+f23 = overload(control, compose)
       '';
     };
 
