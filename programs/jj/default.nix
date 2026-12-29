@@ -1,4 +1,4 @@
-{ ... }: {
+{ pkgs, lib, ... }: {
   imports = [
     ./graph-colors.nix
     ./jj-check.nix
@@ -49,6 +49,17 @@
                 timestamp.format("%Y-%m-%d"),
             )
         '';
+        # if the description is empty, display its diff summary instead
+        "format_commit_description_summary(commit)" = ''
+          coalesce(
+            description.first_line(),
+            label(
+              "description placeholder",
+              comment("for some reason, TreeDiff.summary() has a trailing newline, so remove it") ++
+              replace(regex:"\n$", diff.summary(), |_| "")
+            )
+          )
+        '';
       };
 
       templates = {
@@ -78,6 +89,13 @@
         # git-like aliases
         blame = ["file" "annotate"];
         cat = ["file" "show"];
+
+        # shortcuts
+        a = ["absorb"];
+        ed = ["edit"];
+        sq = ["squash"];
+        rb = ["rebase"];
+        sh = ["show"];
       };
     };
   };
