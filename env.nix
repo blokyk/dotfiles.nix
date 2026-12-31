@@ -13,6 +13,8 @@ let
     fi
   '';
 in {
+  imports = [ ./misc/unset-null-variables.nix ];
+
   # ! this is bad but it's not my fault home-manager is bad
   home.file = {
     "${zdotdir}/.zprofile".text = lib.mkBefore resetEnvScript;
@@ -23,6 +25,11 @@ in {
     TERM = "xterm-256color";
     ANDROID_HOME = config.home.homeDirectory + "/Android/Sdk";
     DOTNET_CLI_TELEMETRY_OPTOUT = true;
+    GDK_PIXBUF_MODULE_FILE = null;
+    GST_PLUGIN_SYSTEM_PATH_1_0 = null;
+    GIO_LAUNCHED_DESKTOP_FILE_PID = null;
+    GIO_EXTRA_MODULES = null;
+    GI_TYPELIB_PATH = null;
   };
 
   xdg.enable = true;
