@@ -21,6 +21,8 @@
 
       # ensures that firefox *always* sends touch events correctly
       "dom.w3c_touch_events.enabled" = 1;
+      # make firefox use the gtk cursor
+      "widget.gtk.legacy-cursors.enabled" = true;
     };
   };
 

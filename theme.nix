@@ -45,14 +45,14 @@
     package = pkgs.whitesur-icon-theme;
   };
 
-  # gtk.cursorTheme = {
-  #   name = "capitaine-cursors-lo";
-  #   package = pkgs.capitaine-cursors;
-  # };
+  gtk.cursorTheme = {
+    name = "capitaine-cursors";
+    package = pkgs.capitaine-cursors;
+  };
 
-  # home.pointerCursor = {
-  #   enable = true;
-  #   name = "capitaine-cursors-lo";
-  #   package = pkgs.capitaine-cursors;
-  # };
+  home.pointerCursor = {
+    enable = true;
+    name = "capitaine-cursors";
+    package = pkgs.capitaine-cursors;
+  };
 }
